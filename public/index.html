@@ -3,20 +3,24 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Order Tracker </title>
+    <title>Order Tracker</title>
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
     <main class="shell">
-      <header class="top">   
-      </header>
-      <section class="hero">    
-        <h1>Журнал заказов</h1>  
+      <header class="top"></header>
+      <section class="hero">
+        <h1>Журнал заказов</h1>
       </section>
       <section class="panel">
         <div class="panel-head">
           <h2>Рабочая область</h2>
           <div class="toolbar">
+            <select id="pageSize" aria-label="Записей на странице">
+              <option value="3">По 3 заказа</option>
+              <option value="6" selected>По 6 заказов</option>
+              <option value="9">По 9 заказов</option>
+            </select>
             <button id="reload" class="secondary">Обновить</button>
           </div>
         </div>
